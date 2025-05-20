@@ -1,10 +1,10 @@
 # 🚀 O2O Project Wiki
 
-## 🏠 [Home](Home)
+# 🏠 [Home](Home)
 
-## 🛠️ BackEnd
+# 🛠️ BackEnd
 
-### 📋 요구사항 분석
+## 📋 요구사항 분석
   - [📝 요구 사항 분석 Ver.1](요구-사항-분석-Ver1)
   - [📝 요구 사항 분석 Ver.2](요구-사항-분석-Ver2)
 
