@@ -1,5 +1,3 @@
-# Home
-
 ## 프로젝트 소개
 
 - 프로젝트명: InnerCircle O2O Project 🍏
@@ -16,9 +14,7 @@
 
 ---
 
-## 구성원
-
-<h2>구성원 👥👥</h2>
+## 구성원 👥👥
 
 <table border="1" cellspacing="0" cellpadding="8">
   <!-- 백엔드 구분 라인 -->
