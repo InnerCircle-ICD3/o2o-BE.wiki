@@ -1,9 +1,6 @@
-# 🚀 InnerCircle O2O Project Wiki
-
----
+# 🚀 O2O Project Wiki
 
 ## 🏠 [Home](Home)
-
 ---
 
 ## 🛠️ BackEnd
