@@ -2,6 +2,20 @@
 
 # 🏠 [Home](Home)
 
+## 🫂 TEAM
+> [🌠 잇고잇고 FE Team]
+  - [서재완](https://github.com/SeoJaeWan)
+  - [박보라](https://github.com/brparkk)
+  - [이유진](https://github.com/LeeEugene1)
+  - [장한솔](https://github.com/sanholl)
+
+> [🌠 잇고잇고 BE Team]
+  - [박경태](https://github.com/ktae23)
+  - [최원준](https://github.com/wonjun3991)
+  - [박현주](https://github.com/hj4645)
+  - [이다영](https://github.com/youngDaLee)
+  - [이수찬](https://github.com/suzhanlee)
+
 # 🛠️ BackEnd
 
 ## 📋 요구사항 분석
@@ -79,23 +93,5 @@
   - (회의록 추가)
 ---
 
-## 🏆 MVP 및 결과
-- [📱 Client App 데모 영상](Client-App-데모-영상)
-- [🖥️ Admin App 데모 영상](Admin-App-데모-영상)
-- [🏅 최종 발표 영상](최종-발표-영상)
 
----
 
-## 🫂 TEAM
-> [🌠 잇고잇고 FE Team]
-  - [서재완](https://github.com/SeoJaeWan)
-  - [박보라](https://github.com/brparkk)
-  - [이유진](https://github.com/LeeEugene1)
-  - [장한솔](https://github.com/sanholl)
-
-> [🌠 잇고잇고 BE Team]
-  - [박경태](https://github.com/ktae23)
-  - [최원준](https://github.com/wonjun3991)
-  - [박현주](https://github.com/hj4645)
-  - [이다영](https://github.com/youngDaLee)
-  - [이수찬](https://github.com/suzhanlee)
