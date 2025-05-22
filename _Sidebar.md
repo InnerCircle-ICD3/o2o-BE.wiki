@@ -19,15 +19,14 @@
 # 🛠️ BackEnd
 
 ## 📋 요구사항 분석
-  - [📝 요구 사항 분석 Ver.1](요구-사항-분석-Ver1)
-  - [📝 요구 사항 분석 Ver.2](요구-사항-분석-Ver2)
+  - [📝 기획안](https://www.notion.so/EatnGo-EatGo-1dfd5beeb0c08091a4b6d1589e7a68c3)
 
 ## 🏗️ 프로젝트 구조
   - [딥위키](https://deepwiki.com/InnerCircle-ICD3/o2o-BE/3-core-components)
 
 ## 🚀 CI / CD
-  - [🔄 배포 파이프라인 구성 Ver.1 - dev](배포-파이프라인-구성-Ver1-dev)
-  - [🔄 배포 파이프라인 구성 Ver.2 - prod](배포-파이프라인-구성-Ver2-prod)
+![스크린샷 2025-05-22 오후 9 17 24](https://github.com/user-attachments/assets/fc9f30b9-6fd3-4f4c-b5bb-a7a71152f94e)
+
 
 ## 🗒️ API 연동 문서
   - [🔗 고객용 API 연동 가이드](http://eatngo-ecs-alb-1374278333.ap-northeast-2.elb.amazonaws.com:8080/swagger-ui/index.html)
