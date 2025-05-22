@@ -23,9 +23,7 @@
   - [📝 요구 사항 분석 Ver.2](요구-사항-분석-Ver2)
 
 ## 🏗️ 프로젝트 구조
-  - [🏗️ 프로젝트 구조 Ver.1](프로젝트-구조-Ver1)
-  - [🏗️ 프로젝트 구조 Ver.2](프로젝트-구조-Ver2)
-  - [🏗️ 프로젝트 구조 Ver.3](프로젝트-구조-Ver3)
+  - [딥위키](https://deepwiki.com/InnerCircle-ICD3/o2o-BE/3-core-components)
 
 ## 🚀 CI / CD
   - [🔄 배포 파이프라인 구성 Ver.1 - dev](배포-파이프라인-구성-Ver1-dev)
