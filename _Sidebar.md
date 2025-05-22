@@ -21,7 +21,7 @@
 
 ## 🏗️ 프로젝트 구조
   - [BE 딥위키](https://deepwiki.com/InnerCircle-ICD3/o2o-BE/3-core-components)
-  - [BE 딥위키](https://deepwiki.com/InnerCircle-ICD3/o2o-FE/3.4-core-components)
+  - [FE 딥위키](https://deepwiki.com/InnerCircle-ICD3/o2o-FE/3.4-core-components)
 
 ## 🗒️ API 연동 문서
   - [🔗 고객용 API 연동 가이드](http://eatngo-ecs-alb-1374278333.ap-northeast-2.elb.amazonaws.com:8080/swagger-ui/index.html)
