@@ -27,10 +27,6 @@
   - [🔗 고객용 API 연동 가이드](http://eatngo-ecs-alb-1374278333.ap-northeast-2.elb.amazonaws.com:8080/swagger-ui/index.html)
   - [🔗 점주용 API 연동 가이드](http://eatngo-ecs-alb-1374278333.ap-northeast-2.elb.amazonaws.com:8081/swagger-ui/index.html)
 
-## 🎨 UI/UX 설계
-  - [🖌️ 와이어프레임](와이어프레임)
-  - [🎨 디자인 시스템](디자인-시스템)
-
 ---
 
 
