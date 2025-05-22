@@ -27,36 +27,14 @@
   - [🏗️ 프로젝트 구조 Ver.2](프로젝트-구조-Ver2)
   - [🏗️ 프로젝트 구조 Ver.3](프로젝트-구조-Ver3)
 
-## 🗄️ DB 설계
-  - [🗂️ 데이터 다이어그램](데이터-다이어그램)
-  - [📊 테이블 다이어그램 Ver.1](테이블-다이어그램-Ver1)
-  - [📊 테이블 다이어그램 Ver.2](테이블-다이어그램-Ver2)
-  - [📊 테이블 다이어그램 Ver.3 - dev](테이블-다이어그램-Ver3-dev)
-  - [📊 테이블 다이어그램 Ver.3 - prod](테이블-다이어그램-Ver3-prod)
-
 ## 🚀 CI / CD
   - [🔄 배포 파이프라인 구성 Ver.1 - dev](배포-파이프라인-구성-Ver1-dev)
   - [🔄 배포 파이프라인 구성 Ver.2 - prod](배포-파이프라인-구성-Ver2-prod)
 
-## 📈 모니터링
-  - [📊 추가 예정]
+## 🗒️ API 연동 문서
+  - [🔗 고객용 API 연동 가이드](http://eatngo-ecs-alb-1374278333.ap-northeast-2.elb.amazonaws.com:8080/swagger-ui/index.html)
+  - [🔗 점주용 API 연동 가이드](http://eatngo-ecs-alb-1374278333.ap-northeast-2.elb.amazonaws.com:8081/swagger-ui/index.html)
 
-## 📚 Git Convention
-  - [🧾 Git Convention](Git-문서화)
-
-## 🗒️ API 문서화
-  - [🧾 Swagger Docs](Swagger-Docs)
-
-## 🛡️ Troubleshooting
-  - [🗣️ 추가 예정]
-
-## 👨‍🏫 멘토링 일지
-  - [멘토링 일지](멘토링-일지)
-
-## 👥 O2O 개발팀 회의록
-  - [🗓️ 회의록 25-xx-xx](회의록-25-xx-xx)
-  - [🗓️ 회의록 25-xx-xx](회의록-25-xx-xx)
-  - (회의록 추가)
 ---
 
 # 🎨 FrontEnd
@@ -72,25 +50,6 @@
   - [🖌️ 와이어프레임](와이어프레임)
   - [🎨 디자인 시스템](디자인-시스템)
 
-## ⚙️ FE 배포 및 운영
-  - [🚀 배포 파이프라인](배포-파이프라인-FE)
-
-## 📚 Git Convention
-  - [🧾 Git Convention](Git-문서화-FE)
-
-## 🗒️ API 연동 문서
-  - [🔗 API 연동 가이드](API-연동-가이드)
-
-## 🛡️ Troubleshooting
-  - [🗣️ 추가 예정]
-
-## 👨‍🏫 멘토링 일지
-  - [멘토링 일지](멘토링-일지)
-
-## 👥 O2O 개발팀 회의록
-  - [🗓️ 회의록 25-xx-xx](회의록-25-xx-xx)
-  - [🗓️ 회의록 25-xx-xx](회의록-25-xx-xx)
-  - (회의록 추가)
 ---
 
 
