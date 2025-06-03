@@ -1,4 +1,4 @@
-# 📦 S3 Presigned URL을 이용한 이미지 업로드 가이드 (React & Spring Boot)
+# 📦 S3 Presigned URL을 이용한 이미지 업로드 가이드
 
 ## 🗺️ 전체 아키텍처 흐름
 
@@ -25,7 +25,7 @@ sequenceDiagram
 
 ---
 
-## 🛠️ 백엔드(Spring Boot) 구현
+## 🛠️ 백엔드 구현
 
 ### Presigned URL 발급 API
 
