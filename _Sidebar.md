@@ -33,6 +33,9 @@
   - [🔗 고객용 API 연동 가이드](http://eatngo-ecs-alb-1374278333.ap-northeast-2.elb.amazonaws.com:8080/swagger-ui/index.html)
   - [🔗 점주용 API 연동 가이드](http://eatngo-ecs-alb-1374278333.ap-northeast-2.elb.amazonaws.com:8081/swagger-ui/index.html)
 
+## 🧑‍🧑‍🧒‍🧒Collaboration Protocols
+  - [에러코드 정의](에러코드-정의)
+
 ## 🛡️ Troubleshooting
   - [이미지 처리: S3 Presinged-Url](S3-Presigned-Url)
 
