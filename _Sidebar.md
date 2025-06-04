@@ -35,9 +35,9 @@
 
 ## 🧑‍🧑‍🧒‍🧒 Collaboration Protocols
   - [에러코드 정의](에러코드-정의)
+  - [이미지 처리: S3 Presinged-Url](S3-Presigned-Url)
 
 ## 🛡️ Troubleshooting
-  - [이미지 처리: S3 Presinged-Url](S3-Presigned-Url)
 
 ## 👨‍🏫 멘토링 일지
   - [멘토링 일지](멘토링-일지)
